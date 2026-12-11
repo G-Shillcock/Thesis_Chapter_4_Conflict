@@ -1,4 +1,4 @@
-https://doi.org/10.5281/zenodo.25093862
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25093862.svg)](https://doi.org/10.5281/zenodo.25093862)
 
 # Thesis_Chapter_4_Conflict
 Code for Thesis Chapter 4 Conflict
